@@ -1,0 +1,234 @@
+/* Shared styles for text, links, and images. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fbf8f3;
+  color: #211732;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #55318a;
+}
+
+a:focus {
+  outline: 3px solid #914eca;
+  outline-offset: 3px;
+}
+
+h1, h2, h3, p, figure {
+  margin: 0 0 12px;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 60px;
+}
+
+h1 em {
+  display: block;
+  color: #55318a;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+figcaption {
+  margin-top: 6px;
+  color: #544b61;
+  font-size: 14px;
+}
+
+/* Page width and centering. */
+.wrap {
+  width: 92%;
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Keyboard navigation. The skip link appears when focused. */
+.skip {
+  position: absolute;
+  top: -100px;
+  left: 12px;
+  padding: 8px 16px;
+  background-color: white;
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+/* Header and navigation layout. */
+.site-header {
+  border-bottom: 1px solid #ded4e7;
+}
+
+.header-inner, nav, .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-inner {
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.brand {
+  color: #211732;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a {
+  padding: 4px;
+  text-decoration: none;
+}
+
+nav .current, nav a:hover {
+  text-decoration: underline;
+}
+
+/* Introduction and photo layouts. Flexbox puts text and photos side by side. */
+.hero {
+  background-color: #eee4fa;
+}
+
+.hero-layout, .split {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-layout {
+  padding: 48px 0;
+}
+
+.hero-copy, .photo, .support-copy {
+  width: 50%;
+}
+
+/* Introduction labels and action buttons. */
+.eyebrow {
+  color: #55318a;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.actions {
+  margin-top: 20px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #55318a;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #3f206b;
+}
+
+/* Content spacing, cards, and callout boxes. */
+.section {
+  padding: 36px 0;
+}
+
+.intro, .steps {
+  max-width: 750px;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.cards article {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ded4e7;
+  border-top: 5px solid #a47bcb;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.callout, .page-intro {
+  padding: 28px;
+  border-radius: 16px;
+}
+
+.callout {
+  margin-bottom: 36px;
+  background-color: #f6e4d9;
+}
+
+.page-intro {
+  margin-top: 24px;
+  background-color: #eee4fa;
+}
+
+/* Lists on the Respond and Resources pages. */
+.steps, .sources {
+  padding-left: 26px;
+}
+
+.steps li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ded4e7;
+}
+
+.sources li {
+  margin-bottom: 12px;
+}
+
+/* Footer colors and spacing. */
+.site-footer {
+  padding: 24px 0;
+  background-color: #241936;
+  color: white;
+}
+
+/* Mobile layout. Stack the columns and reduce heading sizes. */
+@media (max-width: 720px) {
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .hero-layout, .split, .cards {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-copy, .photo, .support-copy {
+    width: 100%;
+  }
+}
